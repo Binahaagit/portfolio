@@ -11,15 +11,15 @@ export const profile = {
   name: "Binaha Mary Jojy",
   degree: "B.Tech — Computer Science & Business Systems",
   institution: "Model Engineering College",
-  cgpa: "9.12 / 10",
-  focus: "Software · AI/ML · Systems",
+  cgpa: "9.2 / 10",
+  focus: "Software · AI/ML ",
   statement:
     "I build software that turns complex information into useful, understandable systems.",
   location: "Kerala, India",
   github: "https://github.com/Binahaagit",
   // Not yet supplied — Contact section hides these buttons until filled in.
-  email: "",
-  linkedin: "",
+  email: "binahamary@gmail.com",
+  linkedin: "https://www.linkedin.com/in/binaha-mary",
 };
 
 export const about = {
@@ -32,7 +32,7 @@ export const about = {
 };
 
 export const skillGroups = [
-  { key: "01", label: "Languages", items: ["Python", "C", "JavaScript"] },
+  { key: "01", label: "Languages", items: ["Python", "C"] },
   { key: "02", label: "Frontend", items: ["React", "HTML", "CSS"] },
   { key: "03", label: "Backend", items: ["FastAPI", "Flask", "Node.js", "Express"] },
   {
